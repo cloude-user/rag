@@ -1,0 +1,14 @@
+Queue_Name,Project,Deployment_Phase,Initial_Date,Cutover_Date,Status,Dependencies
+Queue_1,Nova,Untransformed,2025-09-01,2025-09-14,Completed,None
+Queue_2,Nova,Untransformed,2025-09-01,2025-09-14,Completed,None
+Queue_3,Nova,Untransformed,2025-09-01,2025-09-14,Completed,None
+Queue_4,Nova,Untransformed,2025-09-15,2025-09-28,In-Progress,None
+Queue_5,Nova,Untransformed,2025-09-15,2025-09-28,In-Progress,None
+Queue_6,Nova,Untransformed,2025-10-01,2025-10-14,Planned,Internal Testing
+QAM,Nova,Transformed,2025-10-15,2025-10-28,Delayed,External API Auth Issue
+QAMD,Nova,Transformed,2025-11-01,2025-11-14,Planned,QAM Completion
+QAMDC,Nova,Transformed,2025-11-15,2025-11-28,Planned,External Dependency
+Queue_7,Nova,Untransformed,2025-12-01,2025-12-14,Planned,None
+Queue_8,Nova,Untransformed,2025-12-15,2025-12-28,Planned,None
+Queue_9,Nova,Untransformed,2026-01-01,2026-01-14,Planned,None
+Queue_10,Nova,Untransformed,2026-01-15,2026-01-28,Planned,None
